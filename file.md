@@ -1,1 +1,3 @@
-hey - this is file from the third commit
+Project notes
+
+Shared development baseline on the dev branch.
